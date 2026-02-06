@@ -1,0 +1,9 @@
+﻿@model Comic
+
+<a asp-controller="Comics" asp-action="Index" class="btn btn-info">Back</a>
+<h1>Details comic</h1>
+
+<img src="@Model.Imagen" style="width:250px; height:250px" />
+<h1 style="color:red">Id: @Model.IdComic</h1>
+<h1 style="color:brown">Nombre: @Model.Nombre</h1>
+<h1 style="color:darkcyan">Descripcion: @Model.Descripcion</h1>
